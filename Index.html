@@ -1,0 +1,1388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="ARCHIVE LABS is an independent creative technology studio building digital experiences, brands, and intelligent business systems.">
+
+<title>ARCHIVE LABS — Creative Technology Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black:#080808;
+  --dark:#111;
+  --white:#f4f4f1;
+  --gray:#999;
+  --line:#303030;
+  --mono:"DM Mono",monospace;
+  --font:"Space Grotesk",sans-serif;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body {
+  background:var(--black);
+  color:var(--white);
+  font-family:var(--font);
+  overflow-x:hidden;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+.section {
+  padding:120px 6%;
+}
+
+.section-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  margin-bottom:60px;
+}
+
+.section-number,.eyebrow {
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:2px;
+  color:var(--gray);
+}
+
+.section-heading p {
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1px;
+  color:var(--gray);
+}
+
+/* NAVIGATION */
+
+.navbar {
+  height:85px;
+  padding:0 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(8,8,8,.97);
+  border-bottom:1px solid var(--line);
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.brand-mark {
+  font-size:29px;
+  font-weight:700;
+  letter-spacing:-4px;
+}
+
+.brand-mark span {
+  color:#888;
+}
+
+.brand-name {
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:3px;
+}
+
+.nav-links {
+  display:flex;
+  gap:38px;
+}
+
+.nav-links a,.nav-contact {
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1.5px;
+  transition:color .3s;
+}
+
+.nav-links a:hover,.nav-contact:hover {
+  color:#999;
+}
+
+.nav-contact {
+  border:1px solid #555;
+  padding:15px 22px;
+}
+
+/* HERO */
+
+.hero {
+  min-height:690px;
+  padding:45px 6% 35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.hero-top {
+  display:flex;
+  justify-content:space-between;
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1.5px;
+  color:var(--gray);
+}
+
+.hero-content {
+  margin:80px 0;
+  animation:heroEnter 1s ease both;
+}
+
+.hero-content h1 {
+  font-size:clamp(65px,12vw,160px);
+  line-height:.82;
+  letter-spacing:-9px;
+  margin-top:25px;
+}
+
+.outline-text {
+  color:transparent;
+  -webkit-text-stroke:1px #f4f4f1;
+}
+
+.hero-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  margin-top:55px;
+}
+
+.hero-bottom p {
+  color:#aaa;
+  font-size:15px;
+  line-height:1.8;
+  max-width:430px;
+}
+
+.round-link {
+  width:105px;
+  height:105px;
+  border:1px solid #555;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:8px;
+  font-family:var(--mono);
+  font-size:9px;
+  text-align:center;
+}
+
+.round-link:hover {
+  background:#222;
+}
+
+.arrow {
+  font-size:20px;
+}
+
+.hero-index {
+  font-family:var(--mono);
+  font-size:10px;
+  color:#777;
+  letter-spacing:2px;
+}
+
+@keyframes heroEnter {
+  from {opacity:0;transform:translateY(25px)}
+  to {opacity:1;transform:translateY(0)}
+}
+
+/* TICKER */
+
+.ticker {
+  overflow:hidden;
+  white-space:nowrap;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:22px 0;
+}
+
+.ticker-track {
+  display:flex;
+  width:max-content;
+  animation:tickerMove 25s linear infinite;
+}
+
+.ticker-track span {
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:3px;
+  padding-right:50px;
+}
+
+@keyframes tickerMove {
+  to {transform:translateX(-50%)}
+}
+
+/* SERVICES */
+
+.services h2,.work>h2 {
+  font-size:clamp(48px,8vw,100px);
+  line-height:.9;
+  letter-spacing:-5px;
+  margin-bottom:65px;
+}
+
+.services h2 span,.work>h2 span,
+.pricing-intro h2 span,.studio h2 span,
+.contact h2 span {
+  color:#777;
+}
+
+.service-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  border-top:1px solid var(--line);
+  border-left:1px solid var(--line);
+}
+
+.service-card {
+  min-height:245px;
+  padding:35px;
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  position:relative;
+  transition:background .3s;
+}
+
+.service-card:hover {
+  background:#151515;
+}
+
+.service-card>span:first-child,.price-number {
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1px;
+  color:#888;
+}
+
+.service-card h3 {
+  font-size:29px;
+  margin:38px 0 12px;
+}
+
+.service-card p {
+  max-width:370px;
+  font-size:13px;
+  color:#999;
+  line-height:1.8;
+}
+
+.service-arrow {
+  position:absolute;
+  top:30px;
+  right:30px;
+  font-size:20px;
+}
+
+/* PRICING */
+
+.pricing {
+  background:#0d0d0d;
+}
+
+.pricing-intro {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:35px;
+  margin-bottom:65px;
+}
+
+.pricing-intro h2 {
+  font-size:clamp(45px,7vw,90px);
+  line-height:.9;
+  letter-spacing:-5px;
+}
+
+.pricing-intro p {
+  max-width:390px;
+  font-size:14px;
+  color:#999;
+  line-height:1.8;
+}
+
+.pricing-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.price-card {
+  border:1px solid var(--line);
+  padding:35px;
+  position:relative;
+  min-height:420px;
+  background:#101010;
+}
+
+.price-card.featured {
+  border-color:#777;
+}
+
+.popular-label {
+  display:block;
+  color:#ddd;
+  font-family:var(--mono);
+  font-size:9px;
+  margin-top:12px;
+  letter-spacing:1px;
+}
+
+.price-card h3 {
+  font-size:25px;
+  margin:25px 0 12px;
+}
+
+.price-description {
+  font-size:13px;
+  color:#999;
+  line-height:1.7;
+  min-height:45px;
+}
+
+.price-amount {
+  font-size:48px;
+  font-weight:600;
+  margin:25px 0;
+  letter-spacing:-3px;
+}
+
+.price-amount span {
+  color:#888;
+}
+
+.price-amount.custom {
+  font-size:28px;
+  line-height:1;
+  letter-spacing:0;
+}
+
+.price-card ul {
+  list-style:none;
+  margin-bottom:35px;
+}
+
+.price-card li {
+  border-bottom:1px solid #292929;
+  padding:10px 0;
+  color:#aaa;
+  font-size:12px;
+}
+
+.price-link {
+  display:inline-block;
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1px;
+  border-bottom:1px solid #888;
+  padding-bottom:8px;
+}
+
+.pricing-disclaimer {
+  margin-top:30px;
+  font-family:var(--mono);
+  font-size:9px;
+  letter-spacing:1px;
+  color:#777;
+}
+
+/* STUDIO */
+
+.studio {
+  min-height:620px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.studio-content {
+  max-width:900px;
+  margin:65px auto;
+}
+
+.studio-content h2 {
+  font-size:clamp(55px,10vw,125px);
+  line-height:.85;
+  letter-spacing:-7px;
+  margin:30px 0;
+}
+
+.studio-description {
+  max-width:550px;
+  font-size:15px;
+  line-height:1.9;
+  color:#999;
+  margin-top:35px;
+}
+
+.studio-footer {
+  display:flex;
+  justify-content:space-between;
+  padding-top:20px;
+  border-top:1px solid var(--line);
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1px;
+  color:#888;
+}
+
+/* PORTFOLIO */
+
+.work {
+  background:#0c0c0c;
+}
+
+.portfolio-grid {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:65px;
+  margin-top:60px;
+}
+
+.portfolio-project:first-child {
+  grid-column:1/-1;
+}
+
+.portfolio-visual {
+  width:100%;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border:1px solid #444;
+  position:relative;
+}
+
+.browser-bar {
+  height:32px;
+  background:#1b1b1b;
+  color:#aaa;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 13px;
+  font-family:var(--mono);
+  font-size:9px;
+  letter-spacing:1px;
+}
+
+.vanta-site,.form-site,.northline-site {
+  height:calc(100% - 32px);
+  position:relative;
+  overflow:hidden;
+}
+
+.vanta-site {
+  background:#171717;
+  color:#f5f3ed;
+  padding:3% 5%;
+  font-family:var(--font);
+}
+
+.vanta-nav,.form-nav,.northline-nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  position:relative;
+  z-index:2;
+  font-family:var(--mono);
+  font-size:clamp(5px,.8vw,10px);
+  letter-spacing:1px;
+}
+
+.vanta-nav strong {
+  font-family:var(--font);
+  font-size:clamp(13px,2vw,25px);
+  letter-spacing:-2px;
+}
+
+.vanta-hero {
+  position:relative;
+  z-index:2;
+  margin-top:7%;
+  width:55%;
+}
+
+.vanta-hero p,.vanta-hero>span {
+  font-family:var(--mono);
+  font-size:clamp(6px,.8vw,10px);
+  letter-spacing:2px;
+}
+
+.vanta-hero h3 {
+  font-size:clamp(40px,8vw,100px);
+  line-height:.8;
+  letter-spacing:-5px;
+  margin:18px 0;
+}
+
+.vanta-button {
+  display:inline-block;
+  border:1px solid #999;
+  padding:12px 16px;
+  margin-top:15px;
+  font-family:var(--mono);
+  font-size:clamp(6px,.7vw,9px);
+  letter-spacing:1px;
+}
+
+.vanta-product {
+  position:absolute;
+  right:0;
+  top:0;
+  width:48%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  opacity:.88;
+  z-index:1;
+  mask-image:linear-gradient(to right,transparent 0%,black 30%);
+}
+
+.vanta-bottom,.form-bottom,.northline-bottom {
+  position:absolute;
+  bottom:4%;
+  left:5%;
+  right:5%;
+  display:flex;
+  justify-content:space-between;
+  z-index:3;
+  font-family:var(--mono);
+  font-size:clamp(5px,.7vw,9px);
+  letter-spacing:1px;
+}
+
+/* FORM HOUSE */
+
+.form-site {
+  background:#d8d4c9;
+  color:#242720;
+  padding:3% 5%;
+  font-family:var(--font);
+}
+
+.form-nav strong {
+  font-family:var(--font);
+  font-size:clamp(11px,1.5vw,20px);
+  letter-spacing:-1px;
+}
+
+.form-hero {
+  position:relative;
+  margin-top:7%;
+}
+
+.form-hero>span,.form-hero p {
+  font-family:var(--mono);
+  font-size:clamp(6px,.8vw,10px);
+  letter-spacing:2px;
+}
+
+.form-hero h3 {
+  font-size:clamp(39px,8vw,100px);
+  line-height:.82;
+  letter-spacing:-5px;
+  margin:15px 0;
+}
+
+.form-circle {
+  position:absolute;
+  right:8%;
+  top:-5%;
+  width:28%;
+  aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#b6b0a0,#62675c 65%,#30372e);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+  font-family:var(--mono);
+  font-size:clamp(9px,1.3vw,16px);
+}
+
+/* NORTHLINE */
+
+.northline-site {
+  background:#d6d0c3;
+  color:#29271f;
+  padding:3% 5%;
+  font-family:var(--font);
+}
+
+.northline-nav strong {
+  font-family:Georgia,serif;
+  font-size:clamp(13px,1.8vw,23px);
+  letter-spacing:2px;
+}
+
+.northline-hero {
+  position:relative;
+  margin-top:8%;
+}
+
+.northline-hero>span,.northline-hero p {
+  font-family:var(--mono);
+  font-size:clamp(6px,.8vw,10px);
+  letter-spacing:2px;
+}
+
+.northline-hero h3 {
+  font-family:Georgia,serif;
+  font-weight:400;
+  font-size:clamp(38px,8vw,100px);
+  line-height:.88;
+  letter-spacing:-4px;
+  margin:17px 0;
+}
+
+.northline-number {
+  position:absolute;
+  right:5%;
+  top:10%;
+  font-family:Georgia,serif;
+  font-size:clamp(25px,5vw,65px);
+  color:#888170;
+}
+
+/* PORTFOLIO DETAILS */
+
+.portfolio-details {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:20px;
+  margin-top:22px;
+}
+
+.concept-label,.portfolio-index {
+  font-family:var(--mono);
+  color:#888;
+  font-size:10px;
+  letter-spacing:1px;
+}
+
+.portfolio-details h3 {
+  font-size:clamp(21px,3vw,32px);
+  margin:10px 0 5px;
+  letter-spacing:-1px;
+}
+
+.portfolio-details p,.portfolio-description {
+  color:#999;
+  font-size:13px;
+  line-height:1.7;
+}
+
+.portfolio-description {
+  max-width:600px;
+  margin-top:15px;
+}
+
+.work-note {
+  margin-top:55px;
+  padding-top:20px;
+  border-top:1px solid #333;
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:2px;
+  color:#888;
+}
+
+/* CONTACT */
+
+.contact {
+  background:#101010;
+}
+
+.contact-intro {
+  margin:55px 0;
+}
+
+.contact h2 {
+  font-size:clamp(55px,10vw,125px);
+  line-height:.85;
+  letter-spacing:-7px;
+  margin:25px 0;
+}
+
+.contact-note {
+  color:#999;
+  font-size:14px;
+  margin-top:25px;
+}
+
+.inquiry-container {
+  border:1px solid #383838;
+  background:#0b0b0b;
+  padding:25px;
+}
+
+.inquiry-heading {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  padding-bottom:20px;
+  border-bottom:1px solid #333;
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1px;
+}
+
+.inquiry-container iframe {
+  display:block;
+  width:100%;
+  min-height:1267px;
+  border:0;
+}
+
+/* FOOTER */
+
+.footer {
+  min-height:100px;
+  padding:30px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  border-top:1px solid var(--line);
+}
+
+.footer-brand {
+  font-weight:700;
+  letter-spacing:2px;
+}
+
+.footer span {
+  font-family:var(--mono);
+  font-size:9px;
+  color:#888;
+  letter-spacing:1px;
+}
+
+/* MOBILE */
+
+@media (min-width:900px) {
+  .portfolio-grid {
+    grid-template-columns:1fr 1fr;
+    column-gap:30px;
+    row-gap:65px;
+  }
+  .portfolio-project:first-child {
+    grid-column:1/-1;
+  }
+}
+
+@media (max-width:700px) {
+  .navbar {
+    height:auto;
+    min-height:75px;
+    padding:15px 5%;
+    flex-wrap:wrap;
+    gap:15px;
+  }
+
+  .nav-links {
+    order:3;
+    width:100%;
+    justify-content:space-between;
+    gap:10px;
+  }
+
+  .nav-links a {
+    font-size:9px;
+  }
+
+  .nav-contact {
+    font-size:9px;
+    padding:11px;
+  }
+
+  .hero {
+    min-height:590px;
+    padding:30px 5%;
+  }
+
+  .hero-top {
+    flex-direction:column;
+    gap:10px;
+    font-size:8px;
+  }
+
+  .hero-content {
+    margin:65px 0;
+  }
+
+  .hero-content h1 {
+    font-size:clamp(55px,14vw,90px);
+    letter-spacing:-4px;
+  }
+
+  .hero-bottom {
+    align-items:flex-start;
+    gap:20px;
+  }
+
+  .hero-bottom p {
+    font-size:12px;
+  }
+
+  .round-link {
+    width:80px;
+    height:80px;
+    flex-shrink:0;
+  }
+
+  .section {
+    padding:80px 5%;
+  }
+
+  .section-heading {
+    align-items:flex-start;
+    flex-direction:column;
+    margin-bottom:40px;
+  }
+
+  .services h2,.work>h2 {
+    font-size:55px;
+    letter-spacing:-3px;
+  }
+
+  .service-grid,.pricing-grid {
+    grid-template-columns:1fr;
+  }
+
+  .service-card {
+    min-height:210px;
+    padding:25px;
+  }
+
+  .pricing-intro {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .pricing-intro h2 {
+    font-size:55px;
+  }
+
+  .price-card {
+    padding:27px;
+  }
+
+  .studio-content h2,.contact h2 {
+    font-size:58px;
+    letter-spacing:-4px;
+  }
+
+  .studio-footer {
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .portfolio-grid {
+    gap:45px;
+  }
+
+  .portfolio-visual {
+    aspect-ratio:4/3;
+  }
+
+  .portfolio-details {
+    align-items:flex-start;
+  }
+
+  .portfolio-details p {
+    font-size:10px;
+  }
+
+  .portfolio-description {
+    font-size:12px;
+  }
+
+  .vanta-hero h3,.form-hero h3,.northline-hero h3 {
+    letter-spacing:-2px;
+  }
+
+  .vanta-product {
+    width:45%;
+  }
+
+  .inquiry-container {
+    padding:12px;
+  }
+
+  .inquiry-heading {
+    font-size:8px;
+  }
+
+  .footer {
+    flex-direction:column;
+    align-items:flex-start;
+    padding:30px 5%;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <a href="#home" class="brand">
+    <span class="brand-mark">A<span>L</span></span>
+    <span class="brand-name">ARCHIVE LABS</span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="#services">SERVICES</a>
+    <a href="#pricing">PRICING</a>
+    <a href="#studio">STUDIO</a>
+    <a href="#work">WORK</a>
+  </nav>
+
+  <a href="#contact" class="nav-contact">LET'S TALK ↗</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-top">
+    <span>INDEPENDENT CREATIVE TECHNOLOGY STUDIO</span>
+    <span>EST. 2026 / AVAILABLE WORLDWIDE</span>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow">DIGITAL THINKING. CREATIVE EXECUTION.</p>
+    <h1>CULTURE<br>MEETS<br><span class="outline-text">TECHNOLOGY.</span></h1>
+
+    <div class="hero-bottom">
+      <p>We build digital experiences, distinctive identities, and intelligent systems for businesses ready to move differently.</p>
+      <a href="#services" class="round-link">
+        <span>EXPLORE<br>OUR WORLD</span>
+        <span class="arrow">↓</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-index">AL / 001 — CREATIVE DIVISION</div>
+</section>
+
+<section class="ticker">
+  <div class="ticker-track">
+    <span>DESIGN WITHOUT LIMITS ✳ DIGITAL WITHOUT BORDERS ✳ TECHNOLOGY WITH PURPOSE ✳</span>
+    <span>DESIGN WITHOUT LIMITS ✳ DIGITAL WITHOUT BORDERS ✳ TECHNOLOGY WITH PURPOSE ✳</span>
+  </div>
+</section>
+
+<section class="services section" id="services">
+  <div class="section-heading">
+    <span class="section-number">01 / WHAT WE DO</span>
+    <p>CREATIVE THINKING. PRACTICAL SOLUTIONS.</p>
+  </div>
+
+  <h2>BUILT FOR<br>WHAT'S <span>NEXT.</span></h2>
+
+  <div class="service-grid">
+    <article class="service-card">
+      <span>01 — DIGITAL</span>
+      <h3>Web Experiences</h3>
+      <p>Modern websites and digital storefronts designed to make businesses impossible to overlook.</p>
+      <span class="service-arrow">↗</span>
+    </article>
+
+    <article class="service-card">
+      <span>02 — IDENTITY</span>
+      <h3>Brand Systems</h3>
+      <p>Distinctive visual identities, logos, and creative direction built to create recognition.</p>
+      <span class="service-arrow">↗</span>
+    </article>
+
+    <article class="service-card">
+      <span>03 — COMMERCE</span>
+      <h3>E-Commerce</h3>
+      <p>Digital shopping experiences that bring products, customers, and brands together.</p>
+      <span class="service-arrow">↗</span>
+    </article>
+
+    <article class="service-card">
+      <span>04 — INTELLIGENCE</span>
+      <h3>AI & Automation</h3>
+      <p>Smarter workflows and intelligent business systems that reduce repetitive work.</p>
+      <span class="service-arrow">↗</span>
+    </article>
+  </div>
+</section>
+
+<section class="pricing section" id="pricing">
+  <div class="section-heading">
+    <span class="section-number">02 / INVESTMENT</span>
+    <p>TRANSPARENT STARTING POINTS. CUSTOM SOLUTIONS.</p>
+  </div>
+
+  <div class="pricing-intro">
+    <h2>GOOD WORK.<br><span>REAL VALUE.</span></h2>
+    <p>Every project is different. Our services begin at the prices below. Final proposals are tailored to your goals, scope, and requirements.</p>
+  </div>
+
+  <div class="pricing-grid">
+    <article class="price-card">
+      <span class="price-number">01 / IDENTITY</span>
+      <h3>Brand Identity</h3>
+      <p class="price-description">Build a recognizable brand with a distinctive visual identity.</p>
+      <div class="price-amount">$199<span>+</span></div>
+      <ul>
+        <li>Logo concepts</li>
+        <li>Visual direction</li>
+        <li>Brand color palette</li>
+        <li>Digital brand assets</li>
+      </ul>
+      <a href="#contact" class="price-link">START A PROJECT ↗</a>
+    </article>
+
+    <article class="price-card featured">
+      <span class="price-number">02 / DIGITAL</span>
+      <span class="popular-label">FEATURED SERVICE</span>
+      <h3>Website Development</h3>
+      <p class="price-description">A professional digital presence designed around your business.</p>
+      <div class="price-amount">$499<span>+</span></div>
+      <ul>
+        <li>Custom website design</li>
+        <li>Mobile-responsive layout</li>
+        <li>Contact integration</li>
+        <li>Basic SEO setup</li>
+      </ul>
+      <a href="#contact" class="price-link">START A PROJECT ↗</a>
+    </article>
+
+    <article class="price-card">
+      <span class="price-number">03 / COMMERCE</span>
+      <h3>E-Commerce</h3>
+      <p class="price-description">Turn your products into a professional online shopping experience.</p>
+      <div class="price-amount custom">CUSTOM<br>QUOTE</div>
+      <ul>
+        <li>Online store setup</li>
+        <li>Product organization</li>
+        <li>Shopping experience</li>
+        <li>Store integrations</li>
+      </ul>
+      <a href="#contact" class="price-link">REQUEST A QUOTE ↗</a>
+    </article>
+
+    <article class="price-card">
+      <span class="price-number">04 / INTELLIGENCE</span>
+      <h3>AI & Automation</h3>
+      <p class="price-description">Smarter business systems designed to reduce repetitive work.</p>
+      <div class="price-amount custom">CUSTOM<br>QUOTE</div>
+      <ul>
+        <li>Workflow automation</li>
+        <li>AI-powered systems</li>
+        <li>Business integrations</li>
+        <li>Process optimization</li>
+      </ul>
+      <a href="#contact" class="price-link">REQUEST A QUOTE ↗</a>
+    </article>
+  </div>
+
+  <p class="pricing-disclaimer">STARTING PRICES ONLY. FINAL PROJECT COST DEPENDS ON SCOPE AND REQUIREMENTS.</p>
+</section>
+
+<section class="studio section" id="studio">
+  <div class="section-number">03 / THE STUDIO</div>
+
+  <div class="studio-content">
+    <p class="eyebrow">MORE THAN A DIGITAL AGENCY.</p>
+    <h2>WE DON'T<br>FOLLOW THE<br><span>STANDARD.</span></h2>
+    <p class="studio-description">Archive Labs exists at the intersection of creativity and technology. We combine design thinking, digital innovation, and emerging tools to help ambitious businesses build what comes next.</p>
+  </div>
+
+  <div class="studio-footer">
+    <span>INDEPENDENT BY DESIGN.</span>
+    <span>INNOVATIVE BY NATURE.</span>
+  </div>
+</section>
+
+<section class="work section" id="work">
+  <div class="section-heading">
+    <span class="section-number">04 / THE ARCHIVE</span>
+    <p>SELECTED CREATIVE DIRECTIONS</p>
+  </div>
+
+  <h2>IDEAS INTO<br><span>EXPERIENCES.</span></h2>
+
+  <div class="portfolio-grid">
+
+    <article class="portfolio-project">
+      <div class="portfolio-visual">
+        <div class="browser-bar">
+          <span>VANTA SUPPLY</span>
+          <span>— &nbsp; — &nbsp; ×</span>
+        </div>
+
+        <div class="vanta-site">
+          <div class="vanta-nav">
+            <strong>VANTA®</strong>
+            <span>NEW ARRIVALS &nbsp; COLLECTIONS &nbsp; ABOUT</span>
+            <span>BAG (0)</span>
+          </div>
+
+          <div class="vanta-hero">
+            <p>INDEPENDENT STREET CULTURE / 001</p>
+            <h3>BUILT<br>DIFFERENT.</h3>
+            <span>THE NEW UNIFORM.</span>
+            <div class="vanta-button">SHOP COLLECTION ↗</div>
+          </div>
+
+          <img class="vanta-product"
+            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=1200&auto=format&fit=crop"
+            alt="Streetwear hoodie campaign image"
+            loading="lazy">
+
+          <div class="vanta-bottom">
+            <span>VANTA SUPPLY®</span>
+            <span>EST. 2026 — EVERYDAY UNIFORM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-details">
+        <div>
+          <span class="concept-label">CONCEPT PROJECT 01</span>
+          <h3>VANTA SUPPLY</h3>
+          <p>Streetwear / E-Commerce / Brand Identity</p>
+        </div>
+        <span class="portfolio-index">01 / 03</span>
+      </div>
+
+      <p class="portfolio-description">A premium streetwear concept combining bold editorial direction, distinctive branding, and a modern online store.</p>
+    </article>
+
+    <article class="portfolio-project">
+      <div class="portfolio-visual">
+        <div class="browser-bar">
+          <span>FORM HOUSE</span>
+          <span>— &nbsp; — &nbsp; ×</span>
+        </div>
+
+        <div class="form-site">
+          <div class="form-nav">
+            <strong>FORM HOUSE.</strong>
+            <span>STUDIO &nbsp; METHOD &nbsp; MEMBERSHIP</span>
+            <span>JOIN US ↗</span>
+          </div>
+
+          <div class="form-hero">
+            <span>MOVE WITH INTENTION.</span>
+            <h3>FIND YOUR<br>FORM.</h3>
+            <p>TRAINING FOR A STRONGER WAY OF LIFE.</p>
+            <div class="form-circle">FH<br>STUDIO</div>
+          </div>
+
+          <div class="form-bottom">
+            <span>STRENGTH / BALANCE / MOVEMENT</span>
+            <span>LAS VEGAS — NV</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-details">
+        <div>
+          <span class="concept-label">CONCEPT PROJECT 02</span>
+          <h3>FORM HOUSE</h3>
+          <p>Wellness / Fitness / Digital Experience</p>
+        </div>
+        <span class="portfolio-index">02 / 03</span>
+      </div>
+
+      <p class="portfolio-description">A refined digital identity for a modern fitness studio, designed around movement, balance, and community.</p>
+    </article>
+
+    <article class="portfolio-project">
+      <div class="portfolio-visual">
+        <div class="browser-bar">
+          <span>NORTHLINE ESTATES</span>
+          <span>— &nbsp; — &nbsp; ×</span>
+        </div>
+
+        <div class="northline-site">
+          <div class="northline-nav">
+            <strong>NORTHLINE</strong>
+            <span>PROPERTIES &nbsp; APPROACH &nbsp; JOURNAL</span>
+            <span>CONTACT ↗</span>
+          </div>
+
+          <div class="northline-hero">
+            <span>REAL ESTATE / A DIFFERENT PERSPECTIVE</span>
+            <h3>SPACE TO<br>LIVE WELL.</h3>
+            <p>THOUGHTFUL HOMES. EXCEPTIONAL LIVING.</p>
+            <div class="northline-number">Nº 001</div>
+          </div>
+
+          <div class="northline-bottom">
+            <span>PRIVATE RESIDENCES</span>
+            <span>DISCOVER NORTHLINE ↗</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-details">
+        <div>
+          <span class="concept-label">CONCEPT PROJECT 03</span>
+          <h3>NORTHLINE</h3>
+          <p>Real Estate / Luxury / Web Design</p>
+        </div>
+        <span class="portfolio-index">03 / 03</span>
+      </div>
+
+      <p class="portfolio-description">A luxury real estate website concept using restrained typography, spacious layouts, and sophisticated presentation.</p>
+    </article>
+
+  </div>
+
+  <p class="work-note">INDEPENDENT CONCEPT PROJECTS — NOT CLIENT COMMISSIONS.</p>
+</section>
+
+<section class="contact section" id="contact">
+  <span class="section-number">05 / START SOMETHING</span>
+
+  <div class="contact-intro">
+    <p class="eyebrow">HAVE AN IDEA? LET'S BUILD IT.</p>
+    <h2>MAKE YOUR<br>NEXT MOVE<br><span>MATTER.</span></h2>
+    <p class="contact-note">Tell us about your project. Let's create something meaningful.</p>
+  </div>
+
+  <div class="inquiry-container">
+    <div class="inquiry-heading">
+      <span>ARCHIVE LABS / PROJECT INQUIRY</span>
+      <span>APPLICATION 001</span>
+    </div>
+
+    <iframe
+      data-tally-src="https://tally.so/embed/7XD4EP?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+      loading="lazy"
+      width="100%"
+      height="1267"
+      frameborder="0"
+      marginheight="0"
+      marginwidth="0"
+      title="ARCHIVE LABS - Project Inquiry">
+    </iframe>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <a href="#home" class="footer-brand">ARCHIVE LABS</a>
+  <span>WHERE CULTURE MEETS TECHNOLOGY.</span>
+  <span>© <span id="year"></span> ARCHIVE LABS</span>
+</footer>
+
+<script>
+/* COPYRIGHT YEAR */
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+/* TALLY FORM */
+(function() {
+  var d = document;
+  var w = "https://tally.so/widgets/embed.js";
+
+  function loadTally() {
+    if (typeof Tally !== "undefined") {
+      Tally.loadEmbeds();
+    } else {
+      d.querySelectorAll('iframe[data-tally-src]:not([src])')
+        .forEach(function(frame) {
+          try {
+            var url = new URL(frame.dataset.tallySrc, d.baseURI);
+            if (/^https?:$/.test(url.protocol)) {
+              frame.src = frame.dataset.tallySrc;
+            }
+          } catch (error) {
+            console.error("Tally embed error:", error);
+          }
+        });
+    }
+  }
+
+  if (typeof Tally !== "undefined") {
+    loadTally();
+  } else if (!d.querySelector('script[src="' + w + '"]')) {
+    var script = d.createElement("script");
+    script.src = w;
+    script.onload = loadTally;
+    script.onerror = loadTally;
+    d.body.appendChild(script);
+  }
+})();
+
+/* SMOOTH NAVIGATION */
+document.addEventListener("click", function(event) {
+  var link = event.target.closest('a[href^="#"]');
+  if (!link) return;
+
+  var targetId = link.getAttribute("href");
+  if (!targetId || targetId === "#") return;
+
+  var target = document.getElementById(targetId.substring(1));
+
+  if (target) {
+    event.preventDefault();
+    target.scrollIntoView({
+      behavior:"smooth",
+      block:"start"
+    });
+    history.replaceState(null, "", targetId);
+  }
+});
+
+/* NAVIGATION BACKGROUND */
+var navbar = document.querySelector(".navbar");
+
+window.addEventListener("scroll", function() {
+  if (navbar) {
+    navbar.classList.toggle("scrolled", window.scrollY > 40);
+  }
+});
+</script>
+
+</body>
+</html>
